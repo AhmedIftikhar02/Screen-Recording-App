@@ -1,0 +1,16 @@
+<!-- res/layout/layout_cross_icon.xml -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/cross_icon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/cross"
+        android:contentDescription="Close Widget"
+        app:tint="@color/color_primary" />
+</FrameLayout>

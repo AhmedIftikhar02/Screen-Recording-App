@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Screen Recorder</string>'
+    <string name="navigation_drawer_open">Open Navigation Drawer</string>
+    <string name="navigation_drawer_close">Close Navigation Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="how_to_use_content">
+    Our Screen Recorder app comes with a floating popup button that allows you to access multiple functions while recording. You can easily set a time delay before starting the recording, customize the resolution and FPS to suit your needs, and choose your preferred sound source. You can record video with only internal audio (Android 10+), silent mode, or both internal and external audio. Your recordings can be saved directly to the video gallery or shared instantly.
+</string>
+
+    <string name="about_us_content">
+    We are excited to present our Screen Recorder app, a powerful tool designed to help you capture high-quality screen recordings with ease. Whether you\'re a gamer, educator, or content creator, our app provides all the essential features you need to create professional-looking videos.</string>
+
+</resources>
